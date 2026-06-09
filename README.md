@@ -97,3 +97,63 @@ Other links that apply are:
 - Support negatively a concept: moreover.
 - Express emotion: surprisingly, regrettably, unfortunately, intriguingly.
 - Begin explanation: since.
+
+
+Sentences
+---------
+
+**Sentences' lengths should be at most 20-25 words**
+
+- KO 1: We did several surveys aimed at investigating whether stress increases in proportion to the number of children a couple has and each survey led to the same result, i.e. that there is no correlation, thus confirming the hypothesis that stress in the family is generally cnonected to factors other than size.
+
+- OK 1: We did several surveys aimed at investigatin whether stress increases in proportion to the number of children a couple has. Each survey led to the same result, i.e. that there is no correlation. This confirmed the hypothesis that stress in the family is generally connected to factors other than size.
+
+The original text is 51 longs. Since it is too long, the reader cannot be sure what element is the most important.
+Dividing it as in OK 1 would allow the reader to understand information easily. 
+Key rule: A sentence should be readable in one breath.
+
+
+**Addtion: And**
+
+**Addition: As well as**
+
+**Addition: Moreover, in addition, futhermore**
+
+**Contradict: whereas, however, although, onthe other hand**
+
+**Explanations: because, since, as, in fact**
+
+**Consequence: owing to, due to, as a result of, consequently, thus, therefore, ...**
+
+Personal
+--------
+
+- Consequently highlights the cause. **Accordingly** is used to highlight the consequence rather than the cause.
+
+- Pojection = Translation + Application
+
+- Lead to sth --> incur to sth. Use it to denote bad effects.
+
+- Limit the use of 'Therefore' when necessary. Sometimes consequence relationships do not need 'therefore'.
+
+- Central to [sth] is ...
+
+- Exhibit a behavior instead of has a behavior
+
+- Only --> solely
+
+- Outlines --> walks through the
+
+- In the following paragraphs ... --> In the sequel, ...
+
+- Deep into ... --> delve deeper down into ...
+
+- A enables B --> A prerequisite for B
+
+- It is important to note --> it is important to appreciate
+
+- Maintain != retain. It's the same in Spanish. Think of maintain in the monetary aspect, while retain is to "keep" sth.
+
+- In contrast --> Conversely. Use conversely when for a reverse situation.
+
+- Sth is suitable for X --> Sth suits X.
